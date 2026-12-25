@@ -1,4 +1,5 @@
 #include<iostream>
+#include<cstdio>
 using namespace std;
 int main(){
     int t;
@@ -12,7 +13,7 @@ int main(){
                 cin>>a[i][j];
             }
         }
-        printf("%d %d\n",m,n);
+        printf("%d %d %d\n",m,n,q);
         while(q--){
             int r,c;
             cin>>r>>c;

@@ -1,6 +1,7 @@
 #include <iostream>
 #include <map>
 #include <string>
+#include <cstdio>
 using namespace std;
 int main(){
     int n;
@@ -13,6 +14,7 @@ int main(){
         arr[country]++;
     }
     for(auto i:arr){
-        cout<<i.first<<" "<<i.second<<endl;
+        printf("%s %d\n",i.first.c_str(),i.second);
     }
+    return 0;
 }

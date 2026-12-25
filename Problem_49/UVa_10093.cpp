@@ -33,10 +33,10 @@ int main(){
             }
         }
         if(ans==0){
-            cout<<"such number is impossible!"<<endl;
+            printf("such number is impossible!");
         }
         else{
-            cout<<ans<<endl;
+            printf("%d\n",ans);
         }
     }
     return 0;

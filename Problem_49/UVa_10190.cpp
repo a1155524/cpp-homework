@@ -1,4 +1,5 @@
 #include<iostream>
+#include<cstdio>
 using namespace std;
 int main(){
     long long n,m;
@@ -21,15 +22,15 @@ int main(){
         if(n==1 && check){
             a[i]=1;
             for(int j=0;j<=i;j++){
-                cout<<a[j];
+                printf("%lld",a[j]);
                 if(j<i){
-                    cout<<" ";
+                    printf(" ");
                 }
             }
-            cout<<endl;
+            printf("\n");
         }
         else{
-            cout<<"Boring!"<<endl;
+            printf("Boring!\n");
         }
     }
     return 0;

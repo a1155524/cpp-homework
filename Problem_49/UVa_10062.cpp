@@ -17,7 +17,7 @@ int main(){
         for(int i=1;i<=s.length();i++){
             for(int j=127;j>=0;j--){
                 if(arr[j]==i){
-                    cout<<j<<" "<<i<<endl;
+                    printf("%d %d\n",i,j);
                 }
             }
         }

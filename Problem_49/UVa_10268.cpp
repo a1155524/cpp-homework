@@ -1,6 +1,8 @@
 #include<iostream>
 #include<string>
 #include<sstream>
+#include<vector>
+#include<cstdio>
 using namespace std;
 int main(){
     int x;
@@ -9,16 +11,17 @@ int main(){
         getline(cin,line);
         getline(cin,line);
         stringstream ss(line);
-        int a[1000];
-        int n=0;
-        while(ss>>a[n]){
-            n++;
+        vector<long long> a;
+        long long num;
+        while(ss>>num){
+            a.push_back(num);
         }
-        int ans=0;
+        long long ans=0;
+        int n=a.size();
         for(int i=0;i<n-1;i++){
             ans=ans*x+a[i]*(n-1-i);
         }
-        printf("%d\n",ans);
+        printf("%lld\n",ans);
     }
     return 0;
 }

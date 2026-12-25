@@ -12,7 +12,7 @@ int main(){
                 cin>>a[i][j];
             }
         }
-        cout<<m<<" "<<n<<" "<<q<<endl;
+        printf("%d %d\n",m,n);
         while(q--){
             int r,c;
             cin>>r>>c;
@@ -36,7 +36,7 @@ int main(){
                     break;
                 }
             }
-            cout<<ans<<endl;
+            printf("%d\n",ans);
         }
     }
     return 0;

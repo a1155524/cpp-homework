@@ -1,4 +1,6 @@
 #include<iostream>
+#include<string>
+#include<cstdio>
 using namespace std;
 int main(){
     int x,y;
@@ -43,11 +45,11 @@ int main(){
                 }
             }
         }
-        cout<<orix<<" "<<oriy<<" "<<dirs[direction];
+        printf("%d %d %c",orix,oriy,dirs[direction]);
         if(lost){
-            cout<<" LOST";
+            printf(" LOST");
         }
-        cout<<endl;
+        printf("\n");
     }
     return 0;
 }

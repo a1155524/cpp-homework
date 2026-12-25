@@ -20,7 +20,7 @@ int main() {
         } else if (cnt == 1) {
             printf("1 carry operation.\n)";
         } else {
-            printf("%d carry operations.\n,cnt)";
+            printf("%d carry operations."\n,cnt);
         }
     }
     return 0;

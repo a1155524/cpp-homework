@@ -2,6 +2,7 @@
 #include<string>
 #include<vector>
 #include<map>
+#include<cstdio>
 using namespace std;
 int main(){
     map<char, vector<int>> mp;
@@ -28,7 +29,7 @@ int main(){
         int cnt[11]={0};
         int last[11]={0};
         for(char ch : s){
-            for(int j=1;j<=10; j++){
+            for(int j=1;j<=10;j++){
                 if(mp[ch][j]==1){
                     if(last[j]==0){
                         cnt[j]++;
@@ -40,7 +41,7 @@ int main(){
             }
         }
         for(int j=1;j<=10;j++){
-            cout<<cnt[j]<<(j==10 ? '\n' : ' ');
+            printf("%d%c",cnt[j],(j==10 ? '\n' : ' '));
         }
     }
 }

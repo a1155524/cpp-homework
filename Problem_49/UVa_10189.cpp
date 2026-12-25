@@ -1,4 +1,5 @@
 #include<iostream>
+#include<cstdio>
 using namespace std;
 int main(){
     int n,m;
@@ -11,14 +12,14 @@ int main(){
             }
         }
         if(field>0){
-            cout<<endl;
+            printf("\n");
         }
         field++;
-        cout<<"Field #"<<field<<":"<<endl;
+        printf("Field #%d:\n",field);
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(arr[i][j]=='*'){
-                    cout<<"*";
+                    printf("*");
                 }
                 else{
                     int count=0;
@@ -33,10 +34,10 @@ int main(){
                             }
                         }
                     }
-                    cout<<count;
+                    printf("%d",count);
                 }
             }
-            cout<<endl;
+            printf("\n");
         }
     }
     return 0;

@@ -18,7 +18,7 @@ int main(){
                 count++;
             }
         }
-        cout<<low<<" "<<count<<" "<<(long long)high-low+1<<endl;
+        printf("%d %d %lld\n",low,count,(long long)high-low+1);
     }
     return 0;
 }

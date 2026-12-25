@@ -1,5 +1,6 @@
 #include<iostream>
 #include<string>
+#include<cstdio>
 using namespace std;
 int main(){
     string arr[101];
@@ -14,11 +15,12 @@ int main(){
     for(int i=0;i<max;i++){
         for(int j=n-1;j>=0;j--){
             if(i<arr[j].length()){
-                cout<<arr[j][i];
+                printf("%c",arr[j][i]);
             }else{
-                cout<<" ";
+                printf(" ");
             }
         }
-        cout<<endl;
+        printf("\n");
     }
+    return 0;
 }

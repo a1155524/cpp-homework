@@ -4,10 +4,14 @@ using namespace std;
 int main(){
     string s;
     while(cin>>s){
-        int mx=0,sum=0;
+        int mx=0;
+        long long sum=0;
         for(int i=0;i<s.length();i++){
             int num;
-            if(s[i]>='0' && s[i]<='9'){
+            if(s[i]=='+' || s[i]=='-'){
+                continue;
+            }
+            else if(s[i]>='0' && s[i]<='9'){
                 num=s[i]-'0';
             }
             else if(s[i]>='A' && s[i]<='Z'){
@@ -22,8 +26,8 @@ int main(){
             sum=sum+num;
         }
         int ans=0;
-        for(int i=mx+1;i<=62;i++){
-            if(sum%(i-1)==0){
+        for(int i=2;i<=62;i++){
+            if(i>mx && sum%(i-1)==0){
                 ans=i;
                 break;
             }

@@ -1,4 +1,5 @@
 #include<iostream>
+#include<cstdio>
 using namespace std;
 int main(){
     int i,j;
@@ -18,15 +19,15 @@ int main(){
                 a=a-f[j];
             }
         }
-        cout<<num<<" = ";
+        printf("%d = ",num);
         int start=39;
         while(base[start]==0){
             start--;
         }
         for(j=start;j>=2;j--){
-            cout<<base[j];
+            printf("%d",base[j]);
         }
-        cout<<" (fib)"<<endl;
+        printf(" (fib)\n");
     }
     return 0;
 }

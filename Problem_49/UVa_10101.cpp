@@ -1,39 +1,39 @@
 #include<iostream>
-#include<iomanip>
+#include<cstdio>
 using namespace std;
 void solve(long long n){
     if(n>=10000000){
         solve(n/10000000);
-        cout<<" kuti";
+        printf(" kuti");
         n=n%10000000;
     }
     if(n>=100000){
-        cout<<" "<<n/100000<<" lakh";
+        printf(" %lld lakh",n/100000);
         n=n%100000;
     }
     if(n>=1000){
-        cout<<" "<<n/1000<<" hajar";
+        printf(" %lld hajar",n/1000);
         n=n%1000;
     }
     if(n>=100){
-        cout<<" "<<n/100<<" shata";
+        printf(" %lld shata",n/100);
         n=n%100;
     }
     if(n>0){
-        cout<<" "<<n;
+        printf(" %lld",n);
     }
 }
 int main(){
     long long n;
     int count=0;
     while(cin>>n){
-        cout<<setw(4)<<++count<<".";
+        printf("%4d.",++count);
         if(n==0){
-            cout<<" 0";
+            printf(" 0");
         }else{
             solve(n);
         }
-        cout<<endl;
+        printf("\n");
     }
     return 0;
 }

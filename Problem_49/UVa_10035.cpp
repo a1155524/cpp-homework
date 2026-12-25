@@ -18,9 +18,9 @@ int main() {
         if (cnt == 0) {
             printf("No carry operation.\n");
         } else if (cnt == 1) {
-            printf("1 carry operation.\n)";
+            printf("1 carry operation.\n");
         } else {
-            printf("%d carry operations."\n,cnt);
+            printf("%d carry operations.\n",cnt);
         }
     }
     return 0;

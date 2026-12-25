@@ -1,15 +1,16 @@
 #include<iostream>
 #include<algorithm>
+#include<cstdlib>
 using namespace std;
 int m;
 bool cmp(int a,int b){
     if(a%m!=b%m){
         return a%m<b%m;
     }
-    if(a%2!=b%2){
-        return a%2!=0;
+    if(abs(a)%2!=abs(b)%2){
+        return abs(a)%2==1;
     }
-    if(a%2!=0){
+    if(abs(a)%2==1){
         return a>b;
     }
     return a<b;
